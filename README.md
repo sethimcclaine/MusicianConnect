@@ -73,3 +73,9 @@ export default defineConfig([
   },
 ])
 ```
+
+# GHPages Deployment
+
+`> pnpm ghpages`
+
+[MusicianConnect](https://sethimcclaine.github.io/MusicianConnect/) 

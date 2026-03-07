@@ -22,13 +22,15 @@ export default [
   {
     files: ['**/*.{ts,tsx,js,jsx}'],
     ignores: ['dist', 'node_modules', 'eslint.config.js', 'playwright.config.ts'],
+    ignorePatterns: ['vite.config.ts'],
     languageOptions: {
       parser: tsParser,
       parserOptions: {
         ecmaFeatures: { jsx: true },
         ecmaVersion: 'latest',
         sourceType: 'module',
-        project: './tsconfig.json', 
+        // project: './tsconfig.json', 
+        project: ["./tsconfig.json", "./tsconfig.config.json"],
         tsconfigRootDir: import.meta.dirname,
       },
       globals: {
